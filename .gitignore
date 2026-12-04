@@ -1,0 +1,9 @@
+﻿node_modules/
+.env
+*.log
+uploads/
+dist/
+dist-ssr/
+*.local
+.postman/
+postman/
