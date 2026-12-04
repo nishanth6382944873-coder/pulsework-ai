@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { to: "/employees", label: "Employees" },
   { to: "/users", label: "Users" },
   { to: "/upload", label: "Media" },
+  { to: "/ai", label: "AI Assistant" },
 ];
 
 function Navbar() {

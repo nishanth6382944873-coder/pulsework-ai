@@ -8,6 +8,7 @@ const authRoutes = require("./routes/authroutes");
 const userRoutes = require("./routes/userroutes");
 const projectRoutes = require("./routes/projectroutes");
 const uploadRoutes = require("./routes/uploadrouter");
+const aiRoutes = require("./routes/airoutes");
 const { protect } = require("./middleware/authmiddleware");
 const { notFound, errorHandler } = require("./middleware/errormiddleware");
 
@@ -24,6 +25,7 @@ app.use("/api/auth", authRoutes);
 app.use("/api/users", userRoutes);
 app.use("/api/projects", protect, projectRoutes);
 app.use("/api/upload", protect, uploadRoutes);
+app.use("/api/ai", protect, aiRoutes);
 
 // Test route
 app.get("/", (req, res) => {

@@ -9,6 +9,7 @@ import Employees from "./pages/employees";
 import EmployeeDetail from "./pages/EmployeeDetail";
 import Users from "./pages/Users";
 import Upload from "./pages/Upload";
+import AiAssistant from "./pages/AiAssistant";
 import Login from "./pages/Login";
 import NotFound from "./pages/NotFound";
 
@@ -29,6 +30,7 @@ function App() {
                 <Route path="/employees/:id" element={<EmployeeDetail />} />
                 <Route path="/users" element={<Users />} />
                 <Route path="/upload" element={<Upload />} />
+                <Route path="/ai" element={<AiAssistant />} />
               </Route>
               <Route path="*" element={<NotFound />} />
             </Routes>

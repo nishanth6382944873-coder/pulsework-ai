@@ -60,6 +60,11 @@ export const uploadApi = {
   remove: (id) => api.delete(`/upload/${id}`)
 };
 
+export const aiApi = {
+  generate: (prompt) =>
+    api.post("/ai/generate", { prompt }, { timeout: 30000 })
+};
+
 export const employeesApi = {
   list: () => axios.get("https://jsonplaceholder.typicode.com/users"),
   getById: (id) => axios.get(`https://jsonplaceholder.typicode.com/users/${id}`),
